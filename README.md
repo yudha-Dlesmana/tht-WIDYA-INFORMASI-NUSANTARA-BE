@@ -17,7 +17,7 @@ Frontend (FE) akan menggunakan API ini untuk melakukan autentikasi pengguna dan 
 
 ## Cara Menjalankan
 
-1. **Clone repository**
+1. **Clone repository https://github.com/yudha-Dlesmana/tht-WIDYA-INFORMASI-NUSANTARA-BE.git**
 
 2. install dependencies
 
